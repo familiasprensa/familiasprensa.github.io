@@ -951,8 +951,43 @@ button {
 }
 
 .channel-item__value {
-  font-size: 0.92rem;
+  font-size: 0.96rem;
+  font-weight: 500;
   color: #f4f7fc;
+}
+
+.channel-item__value a {
+  color: #f4f7fc;
+  border-bottom: 1px solid rgba(223, 184, 82, 0.45);
+  padding-bottom: 1px;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.channel-item__value a:hover {
+  color: var(--gold-400);
+  border-color: var(--gold-400);
+}
+
+.channel-item__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.channel-item__wa {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #0f254a !important;
+  background: var(--gold-400);
+  padding: 2px 9px;
+  border-radius: 3px;
+  border-bottom: none !important;
+}
+
+.channel-item__wa:hover {
+  background: #f0d077;
+  color: #0a1933 !important;
 }
 
 /* Pie de página */
