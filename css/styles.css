@@ -1245,6 +1245,90 @@ button {
   z-index: 300;
 }
 
+/* Directorio institucional */
+.directory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.leader-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--navy-900);
+  border-radius: var(--radius-sm);
+  padding: 26px 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.leader-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--rule-strong);
+}
+
+.leader-card--lead {
+  border-top-color: var(--gold-500);
+}
+
+.leader-card__monogram {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+  border: 2px solid var(--gold-500);
+  color: var(--gold-400);
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 4px 12px rgba(15, 37, 74, 0.16);
+}
+
+.leader-card__body {
+  min-width: 0;
+}
+
+.leader-card__role {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--crimson-700);
+  margin-bottom: 4px;
+}
+
+.leader-card__name {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--navy-950);
+}
+
+.leader-card__org {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.directory-note {
+  margin: 22px 0 0;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .hero-card {
@@ -1329,8 +1413,20 @@ button {
   .posts-grid,
   .gallery-grid,
   .kit-grid,
-  .pillars-grid {
+  .pillars-grid,
+  .directory-grid {
     grid-template-columns: 1fr;
+  }
+
+  .leader-card {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .leader-card__monogram {
+    width: 56px;
+    height: 56px;
+    font-size: 1.12rem;
   }
 
   .modal__body {
