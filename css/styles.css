@@ -1316,6 +1316,13 @@ button {
   color: var(--navy-950);
 }
 
+.leader-card__scope {
+  margin: 0 0 4px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
 .leader-card__org {
   margin: 0;
   font-size: 0.82rem;
