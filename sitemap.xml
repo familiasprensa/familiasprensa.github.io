@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Reemplaza TU-USUARIO con tu usuario real de GitHub al publicar -->
   <url>
-    <loc>https://TU-USUARIO.github.io/familias-protegiendo-prensa/</loc>
+    <loc>https://familiasprensa.github.io/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
