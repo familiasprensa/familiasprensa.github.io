@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Reemplaza TU-USUARIO con tu usuario real de GitHub al publicar
+Sitemap: https://TU-USUARIO.github.io/familias-protegiendo-prensa/sitemap.xml

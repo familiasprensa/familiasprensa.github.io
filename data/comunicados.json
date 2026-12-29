@@ -1,0 +1,66 @@
+[
+  {
+    "id": "apertura-sala-de-prensa",
+    "folio": "COM-001",
+    "categoria": "Comunicados",
+    "destacado": true,
+    "ejemplo": true,
+    "titulo": "Familias Protegiendo A Su País A.C. abre su Sala de Prensa Oficial",
+    "resumen": "Este espacio digital concentrará comunicados oficiales, boletines informativos, convocatorias y material gráfico para periodistas, medios de comunicación y la ciudadanía.",
+    "fecha": "2026-12-29",
+    "lectura": "2 min de lectura",
+    "imagen": "assets/hero-familias.jpg",
+    "imagenAlt": "Familias reunidas en una plaza histórica de México al atardecer",
+    "contenido": [
+      "Con el objetivo de fortalecer la comunicación directa con los medios y ofrecer información verificable a la sociedad, Familias Protegiendo A Su País A.C. pone en marcha su Sala de Prensa Oficial.",
+      "A través de este portal, periodistas y ciudadanía podrán consultar de forma ordenada y gratuita:",
+      [
+        "Comunicados y posicionamientos oficiales debidamente fechados y foliados.",
+        "Boletines informativos y resúmenes de actividades comunitarias.",
+        "Galería fotográfica y kit de prensa con el escudo institucional en alta resolución."
+      ],
+      "Nota editorial: este es un comunicado de ejemplo inicial. Cuando nos envíes tu primer boletín real, fotografías o posicionamiento por el chat, lo reemplazaremos de inmediato."
+    ]
+  },
+  {
+    "id": "lineamientos-para-medios",
+    "folio": "BOL-001",
+    "categoria": "Boletines",
+    "destacado": false,
+    "ejemplo": true,
+    "titulo": "Guía de atención a medios y solicitudes de entrevista",
+    "resumen": "Procedimiento sugerido para periodistas, reporteros y productores que requieran información oficial, posturas institucionales o material gráfico.",
+    "fecha": "2026-12-28",
+    "lectura": "2 min de lectura",
+    "imagen": "assets/sala-prensa.jpg",
+    "imagenAlt": "Podio institucional de sala de prensa con micrófonos y carpetas",
+    "contenido": [
+      "El equipo de comunicación de Familias Protegiendo A Su País A.C. atiende solicitudes de medios impresos, digitales, radio y televisión bajo criterios de claridad, respeto y oportunidad.",
+      "Para agilizar la atención de cualquier solicitud periodística, recomendamos incluir:",
+      [
+        "Nombre del periodista y del medio de comunicación.",
+        "Tema de la entrevista, comunicado o dato requerido.",
+        "Fecha límite de publicación o transmisión."
+      ],
+      "Nota editorial: este espacio es una plantilla editable. En cuanto nos compartas tus datos de contacto de prensa (correo, teléfono o ciudad), los integraremos aquí."
+    ]
+  },
+  {
+    "id": "encuentros-dialogo-comunitario",
+    "folio": "EVT-001",
+    "categoria": "Eventos",
+    "destacado": false,
+    "ejemplo": true,
+    "titulo": "Agenda de foros y encuentros con familias",
+    "resumen": "Espacio reservado para anunciar próximas conferencias de prensa, talleres cívicos, jornadas comunitarias y convocatorias abiertas.",
+    "fecha": "2026-12-27",
+    "lectura": "1 min de lectura",
+    "imagen": "assets/dialogo-comunitario.jpg",
+    "imagenAlt": "Familias participando en un diálogo comunitario en salón iluminado",
+    "contenido": [
+      "En esta sección se publicarán las convocatorias a ruedas de prensa, encuentros informativos y actividades realizadas junto a las familias en distintas comunidades.",
+      "Cada evento podrá incluir fecha, hora, sede, programa y enlace de registro o acreditación para medios.",
+      "Nota editorial: envíanos por el chat la información de tu próximo evento (título, fecha, lugar y fotos) para publicarlo en esta portada."
+    ]
+  }
+]
