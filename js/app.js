@@ -147,6 +147,16 @@ function renderDateAndYear() {
   if (yearEl) yearEl.textContent = now.getFullYear();
 }
 
+function getFeaturedLabel(categoria) {
+  const map = {
+    Comunicados: "Comunicado destacado",
+    Noticias: "Noticia destacada",
+    Eventos: "Evento destacado",
+    Boletines: "Boletín destacado"
+  };
+  return map[categoria] || `${categoria} destacado`;
+}
+
 function renderHero() {
   const hero = el("hero-article");
   if (!hero || !allPosts.length) return;
@@ -157,7 +167,7 @@ function renderHero() {
     </div>
     <div class="hero-card__body">
       <div class="eyebrow-row">
-        <span class="category-label">${escapeHTML(featured.categoria)} destacado</span>
+        <span class="category-label">${escapeHTML(getFeaturedLabel(featured.categoria))}</span>
         ${featured.ejemplo ? '<span class="sample-tag">Ejemplo editable</span>' : ""}
       </div>
       <h1 class="hero-card__title">${escapeHTML(featured.titulo)}</h1>
