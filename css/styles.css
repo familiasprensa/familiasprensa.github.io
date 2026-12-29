@@ -1322,6 +1322,22 @@ button {
   color: var(--ink-muted);
 }
 
+.directory-subhead {
+  margin: 34px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule-strong);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--navy-800);
+}
+
+.directory-subhead:first-of-type {
+  margin-top: 0;
+}
+
 .directory-note {
   margin: 22px 0 0;
   font-size: 0.84rem;
